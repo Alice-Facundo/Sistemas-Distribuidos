@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='utf-8'?>
+<estoque><aparelho><id>1</id><nome>teste</nome><marca>teste</marca><preco>0.0</preco>
+<categoria>teste</categoria><deposito>teste</deposito></aparelho></estoque>
